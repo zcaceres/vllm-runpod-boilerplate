@@ -1,0 +1,10 @@
+{
+  "name": "vllm-runpod-boilerplate",
+  "type": "module",
+  "dependencies": {
+    "openai": "^4.73.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0"
+  }
+}
